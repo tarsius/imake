@@ -8,7 +8,7 @@
 
 ;; Package-Version: 1.2.9
 ;; Package-Requires: (
-;;     (emacs      "28.1")
+;;     (emacs      "29.1")
 ;;     (compat     "31.1")
 ;;     (marginalia "2.13"))
 
