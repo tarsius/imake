@@ -72,7 +72,8 @@
 
 (defun imake-targets ()
   "Return a complete list of make targets."
-  (thread-last (split-string (shell-command-to-string "\
+  (thread-last
+    (split-string (shell-command-to-string "\
 make -qp | awk -F':' '/^[a-zA-Z0-9][^$#\/\t=]*:\
 ([^=]|$)/ {split($1,A,/ /);for(i in A)print A[i]}' | \
 sort -u") "\n")
