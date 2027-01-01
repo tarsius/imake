@@ -1,12 +1,12 @@
 ;;; imake.el --- Simple, opinionated make target runner  -*- lexical-binding:t -*-
 
-;; Copyright (C) 2017-2026 Jonas Bernoulli
+;; Copyright (C) 2017-2027 Jonas Bernoulli
 
 ;; Author: Jonas Bernoulli <emacs.imake@jonas.bernoulli.dev>
 ;; Homepage: https://github.com/tarsius/imake
 ;; Keywords: convenience
 
-;; Package-Version: 1.2.9
+;; Package-Version: 1.3.0
 ;; Package-Requires: (
 ;;     (emacs      "29.1")
 ;;     (compat     "31.1")
